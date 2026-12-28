@@ -1,5 +1,19 @@
 # Changelog
 
+## [v0.0.8](https://github.com/monitoring-forge/mackerel-plugin-dnsdist/compare/v0.0.7...v0.0.8) - 2026-12-28
+
+- ci: bump Songmu/tagpr from 1.21.4 to 1.22.0 in the tagpr group by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-dnsdist/pull/28
+- go: bump the dependencies group across 1 directory with 2 updates by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-dnsdist/pull/29
+- go: bump golang.org/x/text from 0.43.0 to 0.44.0 in the dependencies group by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-dnsdist/pull/31
+- ci: bump the dependencies group with 2 updates by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-dnsdist/pull/32
+- Sync files with `monitoring-forge/github-common` by @monitoring-forge-files-sync-action[bot] in https://github.com/monitoring-forge/mackerel-plugin-dnsdist/pull/33
+- go: bump the dependencies group across 1 directory with 2 updates by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-dnsdist/pull/35
+- ci: bump Songmu/tagpr from 1.22.0 to 1.22.1 in the tagpr group by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-dnsdist/pull/37
+- Sync files with `monitoring-forge/github-common` by @monitoring-forge-files-sync-action[bot] in https://github.com/monitoring-forge/mackerel-plugin-dnsdist/pull/36
+- ci: bump actions/create-github-app-token from 3.4.0 to 3.5.0 in the dependencies group across 1 directory by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-dnsdist/pull/38
+- fix: support immutable releases by @kazeburo in https://github.com/monitoring-forge/mackerel-plugin-dnsdist/pull/39
+- ci: attest release archives by @kazeburo in https://github.com/monitoring-forge/mackerel-plugin-dnsdist/pull/40
+
 ## [v0.0.7](https://github.com/monitoring-forge/mackerel-plugin-dnsdist/compare/v0.0.6...v0.0.7) - 2026-11-01
 
 - ci: bump Songmu/tagpr from 1.20.2 to 1.20.3 in the dependencies group by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-dnsdist/pull/12
